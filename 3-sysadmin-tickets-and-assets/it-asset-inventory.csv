@@ -1,0 +1,11 @@
+AssetTag,Hostname,DeviceType,OS_Platform,AssignedUser_Or_Role,Location,IP_Address,Status,Warranty_Or_BackupStatus
+AST-001,DXB-FIN-LT014,Laptop,Windows 11 Enterprise,aisha.almansoori,Dubai-HQ,10.20.10.84,Assigned,Warranty Active (2028-06)
+AST-002,DXB-IT-LT003,Laptop,Windows 11 Enterprise,rohan.nair,Dubai-HQ,10.20.10.41,Assigned,Warranty Active (2028-09)
+AST-003,AUH-HR-LT009,Laptop,Windows 11 Enterprise,fatima.alhashimi,AbuDhabi-Branch,10.30.10.22,Assigned,Warranty Active (2027-11)
+AST-004,DXB-SAL-LT019,Laptop,Windows 11 Enterprise,tariq.mahmoud,Dubai-HQ,10.20.10.95,Assigned,Warranty Active (2028-04)
+AST-005,DXB-STK-LT022,Laptop,Windows 11 Enterprise,IT Spare Pool,Dubai-HQ,DHCP,In Stock,Imaged & Ready for Handover
+SRV-001,DC01,Virtual Machine,Windows Server 2022,Active Directory / DNS / DHCP,Dubai-ServerRoom,10.10.10.10,Production,Daily Backup Verified
+SRV-002,EXCH01,Virtual Machine,Windows Server 2022,Exchange Server / M365 Hybrid,Dubai-ServerRoom,10.10.10.12,Production,Daily Backup Verified
+SRV-003,FS01,Virtual Machine,Windows Server 2022,Department File Server,Dubai-ServerRoom,10.10.20.15,Production,Daily Backup Verified
+INF-001,HV-HOST-01,Hypervisor Host,Windows Server Hyper-V / ESXi,Virtualization Compute Node,Dubai-ServerRoom,10.10.10.5,Production,Healthy (68% Storage Used)
+INF-002,NAS-BKP-01,Storage Appliance,Synology RackStation NAS,SAN/NAS Backup Repository,Dubai-ServerRoom,10.10.30.20,Production,30-Day Retention Healthy
